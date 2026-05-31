@@ -1,91 +1,124 @@
 import React from "react";
 import { Link } from "wouter";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Instagram, Facebook } from "lucide-react";
+import gamanLogo from "@assets/Screenshot_2026-05-16_at_21-48-45_GAMAN_MANUAL_DE_LA_MARCA_-_G_1780222190569.png";
 
 export function Footer() {
   return (
-    <footer className="bg-[#1A2530] text-white pt-16 pb-8 border-t-[8px] border-secondary">
+    <footer style={{ backgroundColor: "#0C0D0D" }} className="text-white pt-14 pb-8 border-t-4 border-[#BC1410]">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-          
-          {/* Brand & About */}
+
+          {/* Brand */}
           <div>
-            <h3 className="text-2xl font-bold font-sans tracking-tight mb-6 text-white">FERROMUNDO</h3>
-            <p className="text-white/70 mb-6 leading-relaxed">
-              La ferretería de confianza en la Patagonia. Herramientas, materiales y soluciones para profesionales de la construcción y el hogar desde 1995.
+            <img
+              src={gamanLogo}
+              alt="GAMAN Ferretería y Corralón"
+              className="h-14 object-contain mb-5 brightness-0 invert"
+            />
+            <p className="text-white/60 mb-6 leading-relaxed text-sm">
+              Ferretería y Corralón en Neuquén. Herramientas, materiales de construcción y soluciones para profesionales y el hogar.
             </p>
-            <div className="flex space-x-4">
-              {/* Social Placeholders */}
-              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
-                <span className="font-bold">F</span>
-              </div>
-              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
-                <span className="font-bold">I</span>
-              </div>
+            <div className="flex space-x-3">
+              <a
+                href="https://www.instagram.com/gamanneuquen"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#BC1410] transition-colors"
+              >
+                <Instagram size={16} />
+              </a>
+              <a
+                href="https://www.facebook.com/gamanferreteria"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#BC1410] transition-colors"
+              >
+                <Facebook size={16} />
+              </a>
+              <a
+                href="https://wa.me/5492994470000"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#25D366] transition-colors"
+                title="WhatsApp"
+              >
+                <svg className="h-4 w-4 fill-white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
             </div>
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="text-lg font-bold font-sans mb-6 text-white">Contacto</h4>
-            <ul className="space-y-4 text-white/80">
+            <h4 className="gaman-heading text-xl mb-6 text-white tracking-wide">Contacto</h4>
+            <ul className="space-y-4 text-white/70 text-sm">
               <li className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                <Phone className="w-4 h-4 text-[#BC1410] shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-semibold text-white">0800-FERROMUNDO</p>
-                  <p className="text-sm">Lunes a Viernes de 8:00 a 18:00</p>
+                  <p className="font-semibold text-white">(0299) 447-0000</p>
+                  <p className="text-xs">Lun a Vie: 8:00 a 18:00 hs</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
-                <p>contacto@ferromundo.com.ar</p>
+                <Mail className="w-4 h-4 text-[#BC1410] shrink-0 mt-0.5" />
+                <p>ventas@gamanferreteria.com.ar</p>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
-                <p>Ruta 22 Km 1214, Neuquén, Argentina</p>
+                <MapPin className="w-4 h-4 text-[#BC1410] shrink-0 mt-0.5" />
+                <p>Av. Argentina 1230, Neuquén Capital</p>
               </li>
             </ul>
           </div>
 
-          {/* Locations */}
+          {/* Sucursales */}
           <div>
-            <h4 className="text-lg font-bold font-sans mb-6 text-white">Sucursales</h4>
-            <ul className="space-y-4 text-white/80">
+            <h4 className="gaman-heading text-xl mb-6 text-white tracking-wide">Sucursales</h4>
+            <ul className="space-y-4 text-white/70 text-sm">
               <li>
                 <p className="font-semibold text-white">Neuquén Centro</p>
-                <p className="text-sm">Ruta 22 Km 1214</p>
+                <p className="text-xs">Av. Argentina 1230</p>
               </li>
               <li>
-                <p className="font-semibold text-white">Cipolletti</p>
-                <p className="text-sm">Ruta 151 Km 3</p>
+                <p className="font-semibold text-white">Neuquén Sur</p>
+                <p className="text-xs">Ruta 22 Km 1215</p>
               </li>
               <li>
-                <p className="font-semibold text-white">General Roca</p>
-                <p className="text-sm">Ruta 22 y San Juan</p>
+                <p className="font-semibold text-white">Plottier</p>
+                <p className="text-xs">Av. Independencia 850</p>
+              </li>
+              <li>
+                <Link href="/sucursales" className="text-[#BC1410] hover:underline font-semibold text-xs">
+                  Ver todas las sucursales →
+                </Link>
               </li>
             </ul>
           </div>
 
           {/* Links */}
           <div>
-            <h4 className="text-lg font-bold font-sans mb-6 text-white">Atención al Cliente</h4>
-            <ul className="space-y-3 text-white/80">
-              <li><Link href="/envios" className="hover:text-secondary transition-colors">Política de Envíos</Link></li>
-              <li><Link href="/devoluciones" className="hover:text-secondary transition-colors">Cambios y Devoluciones</Link></li>
-              <li><Link href="/facturacion" className="hover:text-secondary transition-colors">Facturación A y B</Link></li>
-              <li><Link href="/presupuestos" className="hover:text-secondary transition-colors">Solicitar Presupuesto</Link></li>
-              <li><Link href="/componentes" className="hover:text-secondary transition-colors">Guía de Componentes (Dev)</Link></li>
+            <h4 className="gaman-heading text-xl mb-6 text-white tracking-wide">Atención al Cliente</h4>
+            <ul className="space-y-2 text-white/70 text-sm">
+              <li><Link href="/faq" className="hover:text-[#BC1410] transition-colors">Preguntas Frecuentes</Link></li>
+              <li><Link href="/politicas-devolucion" className="hover:text-[#BC1410] transition-colors">Políticas de Devolución</Link></li>
+              <li><Link href="/trabaja" className="hover:text-[#BC1410] transition-colors">Trabajá con nosotros</Link></li>
+              <li><Link href="/servicio-tecnico" className="hover:text-[#BC1410] transition-colors">Servicio Técnico STIHL</Link></li>
+              <li><Link href="/arrepentimiento" className="hover:text-[#BC1410] transition-colors">Botón de Arrepentimiento</Link></li>
             </ul>
+            <div className="mt-6 pt-4 border-t border-white/10">
+              <h4 className="gaman-heading text-xl mb-3 text-white tracking-wide">Legales</h4>
+              <ul className="space-y-2 text-white/70 text-sm">
+                <li><Link href="/terminos" className="hover:text-[#BC1410] transition-colors">Términos y Condiciones</Link></li>
+                <li><Link href="/privacidad" className="hover:text-[#BC1410] transition-colors">Políticas de Privacidad</Link></li>
+                <li><Link href="/derechos-datos" className="hover:text-[#BC1410] transition-colors">Derechos de Acceso a Datos</Link></li>
+              </ul>
+            </div>
           </div>
 
         </div>
 
-        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/50">
-          <p>© {new Date().getFullYear()} Ferromundo. Todos los derechos reservados.</p>
-          <div className="flex gap-4">
-            <Link href="/terminos" className="hover:text-white transition-colors">Términos y Condiciones</Link>
-            <Link href="/privacidad" className="hover:text-white transition-colors">Políticas de Privacidad</Link>
-          </div>
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40">
+          <p>© {new Date().getFullYear()} GAMAN Ferretería y Corralón. Todos los derechos reservados.</p>
+          <p>Neuquén, Argentina · <span style={{ color: "#BC1410" }}>ventas@gamanferreteria.com.ar</span></p>
         </div>
       </div>
     </footer>

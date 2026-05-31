@@ -1,0 +1,2 @@
+- [GAMAN brand colors](gaman-brand.md) — hex directo en JSX es más robusto que CSS vars para esta paleta; usar #BC1410, #0C0D0D, #491817, #A09B9B.
+- [GAMAN site structure](gaman-site.md) — 12 páginas, sin backend, datos desde mockData.ts; WhatsApp integrado en múltiples puntos.
