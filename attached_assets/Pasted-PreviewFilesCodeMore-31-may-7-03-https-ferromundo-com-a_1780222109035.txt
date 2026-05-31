@@ -1,0 +1,50 @@
+PreviewFilesCodeMore
+31 may, 7:03
+
+https://ferromundo.com.ar/
+
+https://ferromundo.com.ar/sucursales/
+
+https://ferromundo.com.ar/contacto/
+
+https://ferromundo.com.ar/faq/
+
+https://ferromundo.com.ar/trabaja-en-ferromundo/
+
+https://ferromundo.com.ar/ofertas-en-ferromundo/
+
+https://ferromundo.com.ar/ofertas-en-ferromundo/
+
+https://ferromundo.com.ar/servicio-tecnico-stihl/
+
+https://ferromundo.com.ar/trabaja-en-ferromundo/
+
+https://ferro ...
+
+¿Qué te gustaría hacer con estas URLs de Ferromundo? Por ejemplo:
+Used 2 tools
+
+No tasks tracked yet.
+
+Antes de armar el plan necesito acotar el alcance, porque Ferromundo es una tienda WooCommerce con catálogo, carrito, cuentas y checkout — replicar todo eso es muy distinto a clonar las páginas institucionales.
+31 may, 7:05
+
+¿Te gustaría que armemos la estructura de la página de inicio que se ve en la imagen utilizando los elementos estándar del UX Builder (como Banners, Product Grids y Title bars), o preferís profundizar en cómo programar o ajustar este layout individual de producto? https://docs.uxthemes.com/category/39-shortcodes
+
+Para entenderte bien: ese enlace de UX Builder corresponde a WordPress + tema Flatsome (lo que usa ferromundo.com.ar hoy). Este proyecto en cambio es una app React/TanStack Start — no tiene UX Builder, shortcodes ni Flatsome, así que no puedo "armar" la home con bloques de ese builder ni "ajustar" un layout de producto de WooCommerce desde acá.
+
+Lo que sí puedo hacer es recrear visualmente la home (hero, grids de productos, banners, title bars) como componentes React equivalentes.
+Questions answered
+
+No tasks tracked yet.
+
+Entendido. Lovable no es el lugar para eso: este entorno construye apps React desde cero, no se conecta a un WordPress existente para editar su tema, páginas, UX Builder ni productos de WooCommerce. Para tocar el Ferromundo real necesitás entrar al admin de WordPress (/wp-admin) del sitio y editarlo ahí con Flatsome/UX Builder, o pedirle a quien administra ese hosting.
+
+Si en algún momento querés reemplazar ese sitio por uno nuevo hecho acá (o un prototipo de rediseño), avisame y armamos el plan.
+31 may, 7:06
+
+Implementar un sistema de componentes reutilizables para layouts de home y páginas de producto (banners, grids, title bars y secciones) en mi app.
+Working...
+
+Generating concise block updates for you
+No tasks tracked yet.
